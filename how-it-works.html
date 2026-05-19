@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How It Works — LLM Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>How an LLM Works</h1>
+    <p>From your prompt to the generated response</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Dashboard</a>
+    <a href="index.html#what-is-llm">What is an LLM?</a>
+    <a href="index.html#what-is-token">What is a Token?</a>
+    <a href="index.html#comparison">Comparison</a>
+    <a href="index.html#model-cards">Model Cards</a>
+  </nav>
+
+  <main>
+    <section id="timeline">
+      <h2>The LLM Pipeline</h2>
+      <ol class="timeline">
+        <li class="timeline-step">
+          <div class="step-marker">1</div>
+          <div class="step-content">
+            <h3>User Input</h3>
+            <p>The user types a prompt into the interface — a question, instruction, or piece of text for the model to work with.</p>
+          </div>
+        </li>
+        <li class="timeline-step">
+          <div class="step-marker">2</div>
+          <div class="step-content">
+            <h3>Tokenisation</h3>
+            <p>The raw text is split into tokens — small chunks the model can process numerically, such as words or sub-word pieces.</p>
+          </div>
+        </li>
+        <li class="timeline-step">
+          <div class="step-marker">3</div>
+          <div class="step-content">
+            <h3>Embedding</h3>
+            <p>Each token is converted into a high-dimensional vector (embedding) that captures its semantic meaning in mathematical form.</p>
+          </div>
+        </li>
+        <li class="timeline-step">
+          <div class="step-marker">4</div>
+          <div class="step-content">
+            <h3>Attention Layers</h3>
+            <p>The transformer processes embeddings through multiple attention layers, weighing how each token relates to every other token in context.</p>
+          </div>
+        </li>
+        <li class="timeline-step">
+          <div class="step-marker">5</div>
+          <div class="step-content">
+            <h3>Prediction</h3>
+            <p>The model calculates probability scores for every possible next token, selecting the most likely candidate based on its training.</p>
+          </div>
+        </li>
+        <li class="timeline-step">
+          <div class="step-marker">6</div>
+          <div class="step-content">
+            <h3>Output Generation</h3>
+            <p>The chosen tokens are decoded back into readable text and streamed to the user. This cycle repeats until the response is complete.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>BONUS Lab 02 — LLM Model Cards &copy; 2026</p>
+  </footer>
+</body>
+</html>
+
