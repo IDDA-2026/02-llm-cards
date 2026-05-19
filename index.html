@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LLM Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>LLM Dashboard</h1>
+    <p>Compare popular large language models and understand their strengths.</p>
+  </header>
+
+  <nav>
+    <a href="#what-is-llm">What is an LLM?</a>
+    <a href="#what-is-token">Tokens</a>
+    <a href="#comparison">Comparison</a>
+    <a href="#model-cards">Model Cards</a>
+    <a href="how-it-works.html">How It Works</a>
+  </nav>
+
+  <main>
+    <section id="what-is-llm">
+      <h2>What is an LLM?</h2>
+      <p>
+        A Large Language Model is an AI system trained on large amounts of text data.
+        It can understand prompts, generate text, summarize information, write code,
+        answer questions, and help users reason through complex tasks.
+      </p>
+    </section>
+
+    <section id="what-is-token">
+      <h2>What is a Token?</h2>
+      <p>
+        A token is a small piece of text used by language models. It can be a word,
+        part of a word, punctuation, or even a space. Models read and generate text
+        token by token.
+      </p>
+    </section>
+
+    <section id="comparison">
+      <h2>LLM Comparison Table</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Model</th>
+            <th>Provider</th>
+            <th>Context Window</th>
+            <th>Input Price</th>
+            <th>Output Price</th>
+            <th>Reasoning</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Claude Sonnet 4</td>
+            <td>Anthropic</td>
+            <td>200K</td>
+            <td>$3 / 1M</td>
+            <td>$15 / 1M</td>
+            <td class="reasoning-check">✓</td>
+          </tr>
+          <tr>
+            <td>GPT-4.1</td>
+            <td>OpenAI</td>
+            <td>1M</td>
+            <td>$2 / 1M</td>
+            <td>$8 / 1M</td>
+            <td class="reasoning-check">✓</td>
+          </tr>
+          <tr>
+            <td>Gemini 1.5 Pro</td>
+            <td>Google</td>
+            <td>1M</td>
+            <td>$1.25 / 1M</td>
+            <td>$5 / 1M</td>
+            <td class="reasoning-check">✓</td>
+          </tr>
+          <tr>
+            <td>Llama 3.1 70B</td>
+            <td>Meta</td>
+            <td>128K</td>
+            <td>Open weights</td>
+            <td>Open weights</td>
+            <td class="reasoning-cross">✗</td>
+          </tr>
+          <tr>
+            <td>Mistral Large</td>
+            <td>Mistral AI</td>
+            <td>128K</td>
+            <td>$2 / 1M</td>
+            <td>$6 / 1M</td>
+            <td class="reasoning-cross">✗</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="model-cards">
+      <h2>Model Cards</h2>
+
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-header">
+            <span class="card-provider">Anthropic</span>
+            <span class="card-reasoning reasoning-yes">Reasoning</span>
+          </div>
+          <h3 class="card-name">Claude Sonnet 4</h3>
+          <p class="card-tagline">Best for complex analysis, careful writing, and long documents.</p>
+          <ul class="card-specs">
+            <li><span class="spec-label">Context</span><span class="spec-value">200K</span></li>
+            <li><span class="spec-label">Input</span><span class="spec-value">$3 / 1M</span></li>
+            <li><span class="spec-label">Output</span><span class="spec-value">$15 / 1M</span></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <span class="card-provider">OpenAI</span>
+            <span class="card-reasoning reasoning-yes">Reasoning</span>
+          </div>
+          <h3 class="card-name">GPT-4.1</h3>
+          <p class="card-tagline">Best for coding, structured reasoning, and general productivity tasks.</p>
+          <ul class="card-specs">
+            <li><span class="spec-label">Context</span><span class="spec-value">1M</span></li>
+            <li><span class="spec-label">Input</span><span class="spec-value">$2 / 1M</span></li>
+            <li><span class="spec-label">Output</span><span class="spec-value">$8 / 1M</span></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <span class="card-provider">Google</span>
+            <span class="card-reasoning reasoning-yes">Reasoning</span>
+          </div>
+          <h3 class="card-name">Gemini 1.5 Pro</h3>
+          <p class="card-tagline">Best for huge context tasks, research, and multi-document analysis.</p>
+          <ul class="card-specs">
+            <li><span class="spec-label">Context</span><span class="spec-value">1M</span></li>
+            <li><span class="spec-label">Input</span><span class="spec-value">$1.25 / 1M</span></li>
+            <li><span class="spec-label">Output</span><span class="spec-value">$5 / 1M</span></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <span class="card-provider">Meta</span>
+            <span class="card-reasoning reasoning-no">No Reasoning</span>
+          </div>
+          <h3 class="card-name">Llama 3.1 70B</h3>
+          <p class="card-tagline">Best for open-source experiments, self-hosting, and custom AI projects.</p>
+          <ul class="card-specs">
+            <li><span class="spec-label">Context</span><span class="spec-value">128K</span></li>
+            <li><span class="spec-label">Input</span><span class="spec-value">Open weights</span></li>
+            <li><span class="spec-label">Output</span><span class="spec-value">Open weights</span></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <span class="card-provider">Mistral AI</span>
+            <span class="card-reasoning reasoning-no">No Reasoning</span>
+          </div>
+          <h3 class="card-name">Mistral Large</h3>
+          <p class="card-tagline">Best for fast business workflows, multilingual tasks, and balanced cost.</p>
+          <ul class="card-specs">
+            <li><span class="spec-label">Context</span><span class="spec-value">128K</span></li>
+            <li><span class="spec-label">Input</span><span class="spec-value">$2 / 1M</span></li>
+            <li><span class="spec-label">Output</span><span class="spec-value">$6 / 1M</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built for Bonus Lab 02 - LLM Model Cards.</p>
+  </footer>
+</body>
+</html>
