@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How an LLM Works</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>How an LLM Works</h1>
+    <p>A simple timeline showing how a prompt becomes an answer.</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Dashboard</a>
+    <a href="#timeline">Timeline</a>
+  </nav>
+
+  <main>
+    <section id="timeline">
+      <h2>How an LLM Processes a Prompt</h2>
+
+      <ol class="timeline">
+        <li class="timeline-step">
+          <div class="step-marker">1</div>
+          <div class="step-content">
+            <h3>User Input</h3>
+            <p>The user types a prompt into the interface.</p>
+          </div>
+        </li>
+
+        <li class="timeline-step">
+          <div class="step-marker">2</div>
+          <div class="step-content">
+            <h3>Tokenisation</h3>
+            <p>The prompt is split into smaller pieces called tokens.</p>
+          </div>
+        </li>
+
+        <li class="timeline-step">
+          <div class="step-marker">3</div>
+          <div class="step-content">
+            <h3>Embedding</h3>
+            <p>Each token is converted into numbers so the model can process meaning and relationships.</p>
+          </div>
+        </li>
+
+        <li class="timeline-step">
+          <div class="step-marker">4</div>
+          <div class="step-content">
+            <h3>Attention Layers</h3>
+            <p>The model checks which tokens are most important and how they relate to each other.</p>
+          </div>
+        </li>
+
+        <li class="timeline-step">
+          <div class="step-marker">5</div>
+          <div class="step-content">
+            <h3>Prediction</h3>
+            <p>The model predicts the most likely next token based on the prompt and previous tokens.</p>
+          </div>
+        </li>
+
+        <li class="timeline-step">
+          <div class="step-marker">6</div>
+          <div class="step-content">
+            <h3>Output Generation</h3>
+            <p>The predicted tokens are combined into a final response that the user can read.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built for Bonus Lab 02 - LLM Model Cards.</p>
+  </footer>
+</body>
+</html>
