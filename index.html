@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LLM Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>LLM Dashboard</h1>
+    </header>
+    
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="how-it-works.html">How It Works</a>
+    </nav>
+    
+    <main>
+        <section id="what-is-llm">
+            <h2>What is an LLM?</h2>
+            <p>A Large Language Model (LLM) is an AI algorithm that uses deep learning techniques and massively large data sets to understand, summarize, generate and predict new content.</p>
+        </section>
+
+        <section id="what-is-token">
+            <h2>What is a Token?</h2>
+            <p>Tokens are the basic building blocks of language models. They can be words, parts of words, or even single characters.</p>
+        </section>
+
+        <section id="comparison">
+            <h2>LLM Comparison</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Model</th>
+                        <th>Provider</th>
+                        <th>Context Window</th>
+                        <th>Reasoning</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Claude Sonnet 4</td>
+                        <td>Anthropic</td>
+                        <td>200K</td>
+                        <td class="check">✓</td>
+                    </tr>
+                    <tr>
+                        <td>GPT-4o</td>
+                        <td>OpenAI</td>
+                        <td>128K</td>
+                        <td class="check">✓</td>
+                    </tr>
+                    <tr>
+                        <td>Llama 3.1 70B</td>
+                        <td>Meta</td>
+                        <td>128K</td>
+                        <td class="cross">✗</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="model-cards">
+            <h2>Model Cards</h2>
+            <div class="cards-grid">
+                
+                <div class="card card-openai">
+                    <div class="card-inner">
+                        <div class="card-header">
+                            <div class="card-logo-container">
+                                <img src="https://logowik.com/content/uploads/images/openai-white-icon3152.logowik.com.webp" alt="OpenAI Logo" class="card-logo">
+                            </div>
+                            <div class="card-meta">
+                                <span class="card-provider">OPENAI</span>
+                                <span class="card-reasoning reasoning-yes">Reasoning</span>
+                            </div>
+                        </div>
+                        <h3 class="card-name">GPT-4o</h3>
+                        <p class="card-tagline">Best for multimodal tasks, coding assistance, and real-time voice interactions.</p>
+                        <div class="card-specs-container">
+                            <div class="spec-row"><span class="spec-label">Context</span><span class="spec-value">128K</span></div>
+                            <div class="spec-row"><span class="spec-label">Input</span><span class="spec-value">$2.50 / 1M</span></div>
+                            <div class="spec-row"><span class="spec-label">Output</span><span class="spec-value">$10.00 / 1M</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-anthropic">
+                    <div class="card-inner">
+                        <div class="card-header">
+                            <div class="card-logo-container">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Anthropic_logo.svg/120px-Anthropic_logo.svg.png" alt="Anthropic Logo" class="card-logo">
+                            </div>
+                            <div class="card-meta">
+                                <span class="card-provider">ANTHROPIC</span>
+                                <span class="card-reasoning reasoning-yes">Reasoning</span>
+                            </div>
+                        </div>
+                        <h3 class="card-name">Claude Sonnet 4</h3>
+                        <p class="card-tagline">Best for complex analysis, long documents, and agentic workflows.</p>
+                        <div class="card-specs-container">
+                            <div class="spec-row"><span class="spec-label">Context</span><span class="spec-value">200K</span></div>
+                            <div class="spec-row"><span class="spec-label">Input</span><span class="spec-value">$3.00 / 1M</span></div>
+                            <div class="spec-row"><span class="spec-label">Output</span><span class="spec-value">$15.00 / 1M</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-google">
+                    <div class="card-inner">
+                        <div class="card-header">
+                            <div class="card-logo-container">
+                                <img src="https://www.gstatic.com/images/branding/product/2x/google_216dp.png" alt="Google Logo" class="card-logo">
+                            </div>
+                            <div class="card-meta">
+                                <span class="card-provider">GOOGLE</span>
+                                <span class="card-reasoning reasoning-yes">Reasoning</span>
+                            </div>
+                        </div>
+                        <h3 class="card-name">Gemini 1.5 Pro</h3>
+                        <p class="card-tagline">Best for tasks requiring a very long context window of up to one million tokens.</p>
+                        <div class="card-specs-container">
+                            <div class="spec-row"><span class="spec-label">Context</span><span class="spec-value">1M</span></div>
+                            <div class="spec-row"><span class="spec-label">Input</span><span class="spec-value">$1.25 / 1M</span></div>
+                            <div class="spec-row"><span class="spec-label">Output</span><span class="spec-value">$5.00 / 1M</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-meta">
+                    <div class="card-inner">
+                        <div class="card-header">
+                            <div class="card-logo-container">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Meta_Platforms_Inc._logo.svg/120px-Meta_Platforms_Inc._logo.svg.png" alt="Meta Logo" class="card-logo">
+                            </div>
+                            <div class="card-meta">
+                                <span class="card-provider">META</span>
+                                <span class="card-reasoning reasoning-no">No Reasoning</span>
+                            </div>
+                        </div>
+                        <h3 class="card-name">Llama 3.1 70B</h3>
+                        <p class="card-tagline">Best for cost-efficient deployments and open-source customisation.</p>
+                        <div class="card-specs-container">
+                            <div class="spec-row"><span class="spec-label">Context</span><span class="spec-value">128K</span></div>
+                            <div class="spec-row"><span class="spec-label">Input</span><span class="spec-value">$0.59 / 1M</span></div>
+                            <div class="spec-row"><span class="spec-label">Output</span><span class="spec-value">$0.79 / 1M</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-mistral">
+                    <div class="card-inner">
+                        <div class="card-header">
+                            <div class="card-logo-container">
+                                <div class="card-logo-fallback card-logo-mistral">M</div>
+                            </div>
+                            <div class="card-meta">
+                                <span class="card-provider">MISTRAL</span>
+                                <span class="card-reasoning reasoning-no">No Reasoning</span>
+                            </div>
+                        </div>
+                        <h3 class="card-name">Mistral Large 2</h3>
+                        <p class="card-tagline">Best for European compliance requirements and multilingual tasks.</p>
+                        <div class="card-specs-container">
+                            <div class="spec-row"><span class="spec-label">Context</span><span class="spec-value">128K</span></div>
+                            <div class="spec-row"><span class="spec-label">Input</span><span class="spec-value">$2.00 / 1M</span></div>
+                            <div class="spec-row"><span class="spec-label">Output</span><span class="spec-value">$6.00 / 1M</span></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 LLM Dashboard Project</p>
+    </footer>
+</body>
+</html>
