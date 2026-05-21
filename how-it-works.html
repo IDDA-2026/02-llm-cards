@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How It Works - LLM Pipeline</title>
+  <!-- Google Fonts Import -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>LLM Insights Dashboard</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Dashboard</a>
+    <a href="how-it-works.html" class="active">How It Works</a>
+  </nav>
+
+  <main>
+    <section id="timeline">
+      <h2>How an LLM Processes Your Request</h2>
+      <ol class="timeline">
+        
+        <li class="timeline-step">
+          <div class="step-marker">1</div>
+          <div class="step-content">
+            <h3>User Input</h3>
+            <p>The user types a prompt into the interface, sending unformatted raw character strings to the backend infrastructure.</p>
+          </div>
+        </li>
+
+        <li class="timeline-step">
+          <div class="step-marker">2</div>
+          <div class="step-content">
+            <h3>Tokenisation</h3>
+            <p>The raw string is parsed and chopped into distinct architectural pieces called tokens (sub-words, words, or punctuation elements).</p>
+          </div>
+        </li>
+
+        <li class="timeline-step">
+          <div class="step-marker">3</div>
+          <div class="step-content">
+            <h3>Embedding</h3>
+            <p>Tokens are transformed into high-dimensional numerical vectors that map mathematical semantic meaning and context proximity.</p>
+          </div>
+        </li>
+
+        <li class="timeline-step">
+          <div class="step-marker">4</div>
+          <div class="step-content">
+            <h3>Attention Layers</h3>
+            <p>The internal Transformer neural network processes relationships across tokens simultaneously to understand word weight and intent.</p>
+          </div>
+        </li>
+
+        <li class="timeline-step">
+          <div class="step-marker">5</div>
+          <div class="step-content">
+            <h3>Prediction</h3>
+            <p>The system calculates statistical probability distributions across its dynamic dictionary database to discover the next best matching word block.</p>
+          </div>
+        </li>
+
+        <li class="timeline-step">
+          <div class="step-marker">6</div>
+          <div class="step-content">
+            <h3>Output Generation</h3>
+            <p>Tokens convert back into human-readable text and stream sequentially directly to your user interface panel.</p>
+          </div>
+        </li>
+
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 AI Model Architectures Laboratory. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
