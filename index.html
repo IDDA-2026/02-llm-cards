@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>LLM Dashboard</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>LLM Dashboard</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Dashboard</a>
+    <a href="how-it-works.html">How It Works</a>
+    <a href="tokenCounter.html">Token Counter</a>
+  </nav>
+
+  <main>
+
+    <!-- WHAT IS LLM -->
+    <section id="what-is-llm">
+
+      <h2>What is an LLM?</h2>
+
+      <p>
+        LLM stands for Large Language Model. It is a type of artificial intelligence model trained on large amounts of text data.
+      </p>
+
+      <p>
+        LLMs learn patterns in language and generate human-like text by predicting the next token in a sequence.
+      </p>
+
+      <p>
+        Examples of LLMs include GPT-4o by OpenAI, Claude Sonnet 4 by Anthropic, and Gemini 1.5 Pro by Google.
+      </p>
+
+    </section>
+
+    <!-- WHAT IS TOKEN -->
+    <section id="what-is-token">
+
+      <h2>What is a Token?</h2>
+
+      <p>
+        A token is a small piece of text used by LLMs. It can be a word, part of a word, or even a single character.
+      </p>
+
+      <p>
+        Tokens matter because LLMs measure input size and pricing based on tokens.
+      </p>
+
+      <p>
+        Example:
+        "Hello, world!" → ["Hello", ",", " world", "!"]
+      </p>
+
+      <p>
+        In English, fewer tokens are usually needed compared to Azerbaijani because Azerbaijani words can be longer and more complex.
+      </p>
+
+    </section>
+
+    <!-- COMPARISON TABLE -->
+    <section id="comparison">
+
+      <h2>LLM Comparison</h2>
+
+      <table>
+
+        <thead>
+
+          <tr>
+            <th>Model</th>
+            <th>Provider</th>
+            <th>Context Window</th>
+            <th>Input Price</th>
+            <th>Output Price</th>
+            <th>Reasoning</th>
+          </tr>
+
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>GPT-4o</td>
+            <td>OpenAI</td>
+            <td>128K</td>
+            <td>$5</td>
+            <td>$15</td>
+            <td class="reasoning-yes">✓</td>
+          </tr>
+
+          <tr>
+            <td>Claude Sonnet 4</td>
+            <td>Anthropic</td>
+            <td>200K</td>
+            <td>$3</td>
+            <td>$15</td>
+            <td class="reasoning-yes">✓</td>
+          </tr>
+
+          <tr>
+            <td>Gemini 1.5 Pro</td>
+            <td>Google</td>
+            <td>1M</td>
+            <td>$3.5</td>
+            <td>$10.5</td>
+            <td class="reasoning-yes">✓</td>
+          </tr>
+
+          <tr>
+            <td>Llama 3.1 70B</td>
+            <td>Meta</td>
+            <td>128K</td>
+            <td>$0</td>
+            <td>$0</td>
+            <td class="reasoning-no">✗</td>
+          </tr>
+
+          <tr>
+            <td>Mistral Large 2</td>
+            <td>Mistral</td>
+            <td>128K</td>
+            <td>$4</td>
+            <td>$12</td>
+            <td class="reasoning-no">✗</td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>
+      Sources: OpenAI Docs, Anthropic Docs, Google AI Docs, artificialanalysis.ai
+    </p>
+  </footer>
+
+</body>
+
+</html>
