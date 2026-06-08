@@ -1,16 +1,14 @@
-# BONUS Lab 02 - LLM Model Cards 🃏
+# BONUS Lab 01 - LLM Dashboard 💡
 
-<img src="./main.png" alt="Preview of the LLM Model Cards page" style="max-width: 500px; width: 100%;">
+<img src="./main.jpg" alt="image of a girl typing on her keyboard" style="max-width: 500px; width: 100%;">
 
 ## Introduction
 
-In BONUS Lab 01 you built the structure of an LLM Dashboard using semantic HTML. The page works, but it looks like a plain document from the 1990s 😅
+The AI landscape is evolving at an incredible pace. New Large Language Models (LLMs) are released constantly, each with different capabilities, pricing models, and context limits. As a developer or data professional, being able to compare and evaluate these tools is a critical skill.
 
-In this lab you will bring it to life with CSS.
+In this lab, you will build the foundation of an **LLM Dashboard**: A webpage that presents structured information about the most relevant AI language models available today. You will practice creating semantic HTML, structuring content with headings, paragraphs, and tables, and researching real-world technical specifications.
 
-You will do two things. First, you will add a **Model Cards Gallery** to your existing dashboard: a visual grid of cards that makes it easy to compare LLMs at a glance. Second, you will create a **brand new page** that explains how an LLM actually works, styled as an animated vertical timeline.
-
-By the end of this lab you will have a multi-page mini-site that looks like a real product.
+This is **Part 1** of a multi-part series. In later labs, you will style and enhance this page with CSS and JavaScript.
 
 <br>
 
@@ -18,226 +16,129 @@ By the end of this lab you will have a multi-page mini-site that looks like a re
 
 By the end of this lab, you will be able to:
 
-* Link an external CSS stylesheet to an HTML page
-* Use Flexbox and CSS Grid to build responsive layouts
-* Style cards with borders, shadows, and hover effects
-* Use CSS custom properties (variables) to manage a colour palette
-* Create a vertical timeline using pseudo-elements (`::before` and `::after`)
-* Navigate between pages using anchor tags
+- Create a valid HTML document with proper semantic structure
+- Use headings, paragraphs, and tables to organise information
+- Research and interpret technical specifications for AI models
+- Present comparative data clearly in an HTML table
 
 <br>
 
 ## Getting Started
 
-1. Continue with the previous project repo (you will share the same link).
-2. Create a new file called `styles.css` in the same folder.
-3. Link the stylesheet inside the `<head>` of `index.html`:
+### Fork the repository
 
-```html
-<link rel="stylesheet" href="styles.css">
+1. Click the **Fork** button at the top right of this repository page on GitHub.
+2. This will create a copy of the repo under your own GitHub account.
+
+### Clone your fork
+
+1. On your forked repository page, click the green **Code** button and copy the URL.
+2. Open your terminal and run:
+
+```bash
+git clone <paste-the-url-here>
 ```
 
-4. Open `index.html` in your browser: you are ready to start.
+3. Navigate into the project folder:
 
-<br>
-
-## Part 1: CSS Foundations
-
-### Step 1: Set Up Your Colour Palette with CSS Variables
-
-At the top of `styles.css`, declare a set of custom properties inside `:root`. This is your single source of truth for all colours. Every colour you use in the rest of the file must come from one of these variables: no hardcoded hex values allowed anywhere else.
-
-```css
-:root {
-  --color-background: #0d0d0d;
-  --color-surface: #1a1a1a;
-  --color-border: #2e2e2e;
-  --color-text-primary: #f0f0f0;
-  --color-text-secondary: #888888;
-  --color-accent: #7c3aed;
-  --color-accent-hover: #6d28d9;
-}
+```bash
+cd 01-llm-dashboard
 ```
 
-Feel free to change the colors to match your own taste.
+4. Open the folder in VS Code and start working on the lab.
 
 <br>
 
-### Step 2: Style the Base Layout
+## Part 1: What is an LLM?
 
-Apply global styles to the `body`, `header`, `nav`, `main`, and `footer`. At minimum:
+### Step 1: Define Large Language Model
 
-* Set `background-color` and `color` using your variables
-* Choose a font from [Google Fonts](https://fonts.google.com) and import it
-* Give the `header` a bottom border and some padding
-* Style the `nav` links so they are horizontal, have no underline, and change colour on hover
-* Give the `footer` a top border and a smaller font size
+In a new `index.html`, create a section that explains what an LLM is.
 
-<br>
+Your definition should cover:
 
-### Step 3: Style the Comparison Table
+- What the acronym **LLM** stands for
+- A brief explanation of how LLMs work (training on large datasets, predicting next tokens, etc.)
+- At least **two real-world examples** of LLMs
 
-Make the existing comparison table from Lab 01 look polished:
-
-* Remove the default table borders and add your own using `border-collapse` and `var(--color-border)`
-* Highlight the header row with the accent colour
-* Style the reasoning column cells so the ✓ symbol appears in green and the ✗ symbol appears in red
+Use a `<section>` tag with an `<h2>` heading titled **"What is an LLM?"**, followed by one or more `<p>` tags for the explanation.
 
 <br>
 
-## Part 2: Model Cards Gallery
+### Step 2: Define Token
 
-### Step 4: Add the Cards Section to index.html
+Create a second section that explains the concept of a **token** in the context of LLMs.
 
-Below the comparison table section, add a new section to your `index.html`:
+Your definition should cover:
 
-```html
-<section id="model-cards">
-  <h2>Model Cards</h2>
-  <div class="cards-grid">
-    <!-- one .card div per model -->
-  </div>
-</section>
-```
+- What a token is (a chunk of text: roughly 3-4 characters or ¾ of a word on average)
+- Why tokens matter (they are the unit of measurement for context windows and pricing)
+- A simple example, e.g. how the sentence _"Hello, world!"_ might be split into tokens
+- Compare tokens in English vs tokens in Azerbaijani to see what consumes more
 
-Create **at least five cards**, one for each LLM in your comparison table. Each card must follow this structure:
-
-```html
-<div class="card">
-  <div class="card-header">
-    <span class="card-provider">Anthropic</span>
-    <span class="card-reasoning reasoning-yes">Reasoning</span>
-  </div>
-  <h3 class="card-name">Claude Sonnet 4</h3>
-  <p class="card-tagline">Best for complex analysis and long documents</p>
-  <ul class="card-specs">
-    <li><span class="spec-label">Context</span><span class="spec-value">200K</span></li>
-    <li><span class="spec-label">Input</span><span class="spec-value">$3 / 1M</span></li>
-    <li><span class="spec-label">Output</span><span class="spec-value">$15 / 1M</span></li>
-  </ul>
-</div>
-```
-
-Each card must include:
-
-* The **provider name** as a small label
-* The **model name** as a heading
-* A short **tagline** describing what the model is best for (write this yourself — one sentence)
-* A **specs list** with context window, input price, and output price
-* A **reasoning badge**: use class `reasoning-yes` for models that support reasoning and `reasoning-no` for those that do not
+Use a `<section>` tag with an `<h2>` heading titled **"What is a Token?"**, followed by `<p>` tags for the explanation.
 
 <br>
 
-### Step 5: Style the Cards
+## Part 2: The Comparison Table
 
-In `styles.css`, style the cards section:
+### Step 3: Build the LLM Comparison Table
 
-* Give each card a background of `var(--color-surface)`, a border of `var(--color-border)`, and a `border-radius`
-* Add a `box-shadow` and a smooth `transition` so the card lifts on `:hover`
-* Style `.reasoning-yes` with a green background and `.reasoning-no` with a red background
+Create a third section with an `<h2>` heading titled **"LLM Comparison"**.
 
-<br>
+Inside this section, build an HTML `<table>` that compares **at least 5 LLMs**. The table must include the following columns:
 
-## Part 3: How It Works: A New Page
+| Model | Provider | Context Window | Input Price (per 1M tokens) | Output Price (per 1M tokens) | Reasoning |
+| ----- | -------- | -------------- | --------------------------- | ---------------------------- | --------- |
+| ...   | ...      | ...            | ...                         | ...                          | ✓ / ✗     |
 
-<img src="./how-llm-works.png" alt="Preview of the LLM Model Cards page" style="max-width: 500px; width: 100%;">
+**Column definitions:**
 
-### Step 6: Create how-it-works.html
+- **Model**: the name of the model (e.g. `GPT-4o`, `Claude 3.5 Sonnet`)
+- **Provider**: the company behind the model (e.g. OpenAI, Anthropic, Google)
+- **Context Window**: the maximum number of tokens the model can process in one request (e.g. `128K`, `1M`)
+- **Input Price**: cost in USD per 1 million input tokens
+- **Output Price**: cost in USD per 1 million output tokens
+- **Reasoning**: whether the model has an explicit reasoning/thinking mode (`✓` for yes, `✗` for no)
 
-Create a new file called `how-it-works.html` in the same folder. Give it a proper HTML structure with `<!DOCTYPE html>`, `<head>`, and `<body>`. Link the same `styles.css` file.
+Use `<thead>` for the header row (with `<th>` tags) and `<tbody>` for the data rows (with `<tr>` and `<td>` tags).
 
-The page must have:
+**Suggested page to research**:
 
-* The same `<header>` and `<nav>` as `index.html`
-* A `<main>` containing a single section with `id="timeline"`
-* The same `<footer>`
-
-<br>
-
-### Step 7: Add the Timeline Content
-
-Inside the timeline section, explain how an LLM processes a prompt using the following six steps. Use an ordered list `<ol class="timeline">` where each item is a `<li class="timeline-step">`:
-
-1. **User Input**
-2. **Tokenisation**
-3. **Embedding**
-4. **Attention Layers**
-5. **Prediction**
-6. **Output Generation**
-
-Each `<li>` must contain:
-
-```html
-<li class="timeline-step">
-  <div class="step-marker">1</div>
-  <div class="step-content">
-    <h3>User Input</h3>
-    <p>The user types a prompt into the interface.</p>
-  </div>
-</li>
-```
-
-<br>
-
-### Step 8: Style the Timeline
-
-This is the most challenging part of the lab. You will draw the vertical connecting line using a CSS [pseudo-element](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/Pseudo-elements): no extra HTML needed. 
-
-Requirements:
-
-* The `.timeline` list must have `list-style: none`, `padding: 0`, and `position: relative`
-* Use `.timeline::before` to draw a vertical line down the centre-left of the list. Set `content: ""`, `position: absolute`, a fixed `left` value, `top: 0`, `bottom: 0`, a `width` of `2px`, and a background colour using your accent variable
-* Each `.step-marker` must be a circle (use `border-radius: 50%`) positioned over the vertical line
-* Each `.step-content` must sit to the right of the marker with a `margin-left` large enough to clear the line
-* Add a CSS `@keyframes` animation called `fadeInUp` that moves each step from `opacity: 0` and `translateY(20px)` to `opacity: 1` and `translateY(0)`. Apply it to each `.timeline-step` with a staggered delay using `:nth-child` selectors
-
-<br>
-
-### Step 9: Link the Pages Together
-
-In the `<nav>` of `index.html`, add a link to `how-it-works.html`:
-
-```html
-<a href="how-it-works.html">How It Works</a>
-```
-
-In the `<nav>` of `how-it-works.html`, add a link back:
-
-```html
-<a href="index.html">Dashboard</a>
-```
-
-Test that clicking between the two pages works correctly.
+> You can find up-to-date pricing at the providers' official documentation pages or comparison sites like [artificialanalysis.ai](https://artificialanalysis.ai).
 
 <br>
 
 ## HTML File Structure
 
-Your `index.html` must now include these sections in order:
+Your `index.html` must include, at minimum, the following structure:
 
 ```
-<header> ... </header>
-<nav> ... </nav>
-<main>
-  <section id="what-is-llm"> ... </section>
-  <section id="what-is-token"> ... </section>
-  <section id="comparison"> ... </section>
-  <section id="model-cards"> ... </section>
-</main>
-<footer> ... </footer>
-```
-
-Your `how-it-works.html` must include:
-
-```
-<header> ... </header>
-<nav> ... </nav>
-<main>
-  <section id="timeline"> ... </section>
-</main>
-<footer> ... </footer>
+<!DOCTYPE html>
+<html lang="en">
+  <head> ... </head>
+  <body>
+    <header>
+      <h1>LLM Dashboard</h1>
+    </header>
+    <nav> ... </nav>
+    <main>
+      <section id="what-is-llm"> ... </section>
+      <section id="what-is-token"> ... </section>
+      <section id="comparison"> ... </section>
+    </main>
+    <footer> ... </footer>
+  </body>
+</html>"
 ```
 
 <br>
 
-:heart: **Happy coding!** Can't wait to see what's next...
+## Bonus Challenges
+
+- Add a `<caption>` tag to your table with a short description
+- Add a `<footer>` with the sources you used to gather the model data
+
+<br>
+
+:heart: **Happy coding!** In the next lab, you will style this dashboard with CSS to make it look like a real product comparison page.
